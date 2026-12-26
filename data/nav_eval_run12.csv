@@ -1,0 +1,5 @@
+seq,goal_x,goal_y,goal_yaw,status,text,elapsed_s,end_x,end_y,end_yaw,err_x,err_y,err_xy,err_yaw
+1,1.5,0.3,0.0,3,Goal reached.,5.2,1.337,0.263,9.46,0.163,0.037,0.167,-9.46
+2,2.6,0.35,0.0,4,Failed to find a valid plan. Even after executing recovery behaviors.,7.0,1.35,0.263,-0.73,1.25,0.087,1.253,0.73
+3,1.5,0.3,0.0,3,Goal reached.,1.1,1.35,0.263,-0.73,0.15,0.037,0.155,0.73
+4,0.8,0.25,0.0,3,Goal reached.,4.3,0.978,0.258,-3.26,-0.178,-0.008,0.179,3.26

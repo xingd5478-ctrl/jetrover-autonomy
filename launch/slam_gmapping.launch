@@ -1,0 +1,14 @@
+<launch>
+  <!-- Minimal gmapping launch: reuse running bringup (/scan, /odom, /tf) -->
+  <node pkg="gmapping" type="slam_gmapping" name="slam_gmapping" output="screen">
+    <param name="base_frame" value="base_footprint"/>
+    <param name="odom_frame" value="odom"/>
+    <param name="map_frame" value="map"/>
+    <rosparam command="load" file="$(find hiwonder_slam)/config/gmapping_params.yaml"/>
+    <!-- wider map bounds -->
+    <param name="xmin" value="-8.0"/>
+    <param name="xmax" value="8.0"/>
+    <param name="ymin" value="-8.0"/>
+    <param name="ymax" value="8.0"/>
+  </node>
+</launch>

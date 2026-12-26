@@ -1,0 +1,12 @@
+{
+ "runs": 10,
+ "goals_total": 40,
+ "goals_success": 38,
+ "goal_success_rate": 0.95,
+ "full_missions": 8,
+ "full_success_rate": 0.8,
+ "elapsed_mean": 12.02657894736842,
+ "elapsed_median": 12.7,
+ "err_mean": 0.15023684210526317,
+ "err_median": 0.161
+}
