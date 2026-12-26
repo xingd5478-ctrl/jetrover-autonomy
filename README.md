@@ -11,6 +11,7 @@
 [![LiDAR](https://img.shields.io/badge/LiDAR-G4%2012.1Hz-38BDF8?style=for-the-badge)](#)
 [![AMCL](https://img.shields.io/badge/AMCL-38BDF8?style=for-the-badge)](#)
 [![DWA](https://img.shields.io/badge/move__base-DWA-38BDF8?style=for-the-badge)](#)
+[![Pages](https://img.shields.io/badge/Live-GitHub%20Pages-22C55E?style=for-the-badge&logo=githubpages&logoColor=white)](https://xingd5478-ctrl.github.io/jetrover-autonomy/)
 [![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](#license)
 
 **四航点自主巡检 · 10 次重复实验 · 目标点成功率 95%（38/40）· 完整任务 80%（8/10）**
